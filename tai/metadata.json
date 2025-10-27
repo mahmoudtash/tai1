@@ -1,0 +1,8 @@
+
+{
+  "name": "TAI",
+  "description": "TAI: An advanced AI-powered student assistant featuring an interactive chat, voice input with mood analysis, image-based problem solving, smart study planning, and a personal dashboard to track progress.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

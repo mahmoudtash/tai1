@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TAI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              background: '#0d1117',
+              'primary-accent': '#00E0FF',
+              secondary: '#1f6feb',
+              'main-text': '#E6EDF3',
+            },
+            fontFamily: {
+              orbitron: ['Orbitron', 'sans-serif'],
+              roboto: ['Roboto', 'sans-serif'],
+            },
+            keyframes: {
+              glow: {
+                '0%, 100%': { textShadow: '0 0 5px #00E0FF, 0 0 10px #00E0FF, 0 0 15px #00E0FF' },
+                '50%': { textShadow: '0 0 10px #00E0FF, 0 0 20px #00E0FF, 0 0 30px #1f6feb' },
+              },
+              pulse: {
+                '0%, 100%': { opacity: '0.3' },
+                '50%': { opacity: '0.6' },
+              },
+              fadeIn: {
+                '0%': { opacity: '0', transform: 'translateY(20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+               orb: {
+                '0%, 100%': { transform: 'scale(1)', opacity: 0.8 },
+                '50%': { transform: 'scale(1.1)', opacity: 1 },
+              },
+            },
+            animation: {
+              glow: 'glow 3s ease-in-out infinite',
+              pulse: 'pulse 5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              fadeIn: 'fadeIn 0.5s ease-out forwards',
+              orb: 'orb 2s ease-in-out infinite',
+            },
+          },
+        },
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.27.0",
+    "recharts": "https://aistudiocdn.com/recharts@^3.3.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react-dom": "https://aistudiocdn.com/react-dom@^19.2.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-background">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
